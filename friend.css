@@ -1,0 +1,106 @@
+.fontoffren{
+  background: linear-gradient(
+    0deg, rgba(255,100,0), rgba(255,255,0)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  font-size: 50px;
+}
+
+body{
+  background: linear-gradient( 0deg,rgba(255,100,0),rgba(255,0255,2),rgba(255,255,255,1));
+  background-attachment:fixed;
+  
+}
+
+.button-left,.button-right{
+  border:none;
+  width:200px;
+  height:100px;
+  border-radius:50px;
+  cursor:pointer;
+  color:white;
+  font-size:30px;
+  font-weight:bold;
+  text-shadow: 1px 0 10px rgba(255,255,255,1),1px 0 20px rgba(255,255,255,1);
+  transition:transform 0.15s ease,box-shadow 0.15s ease,text-shadow 0.1s ease;
+  
+  margin:50px;
+  
+}
+.button-left:hover,.button-right:hover{
+  transform:translateY(-7px);
+  text-shadow: 1px 0 10px rgba(255,255,255,1),1px 0 20px rgba(255,255,255,1),1px 0 30px rgba(255,255,255,1),1px 0 40px rgba(255,255,255,1),1px 0 50px rgba(255,255,255,1);
+}
+.button-left:active,.button-right:active{
+  transform:translateY(7px);
+  text-shadow: 1px 0 5px rgba(255,255,255,1),1px 0 10px rgba(255,255,255,1),1px 0 15px rgba(255,255,255,1),1px 0 20px rgba(255,255,255,1),1px 0 25px rgba(255,255,255,1);
+}
+
+
+.button-left{
+  background: linear-gradient(80deg,rgba(50,50,50),rgba(100,100,100));
+  
+  box-shadow:
+  1px 4px 13px rgba(255,255,255,1)
+  ,1px 9px 28px rgba(255,255,255,1);
+}
+
+.button-left:hover{
+  box-shadow:
+  1px 8px 10px rgba(255,255,255,1),
+  1px 12px 50px rgba(255,255,255,1);
+}
+
+.button-left:active{
+  box-shadow:
+  1px 2px  10px rgba(255,255,255,1)
+  ,
+  1px 4px 30px rgba(255,255,255,1)
+  ,
+  1px 7px 50px rgba(255,255,255,1)
+  ,1px 7px 60px rgba(255,255,255,1);
+  
+}
+
+.button-right{
+  box-shadow:
+  1px 4px 8px rgba(255,255,255,1)
+  ,1px 7px 13px rgba(0,100,255,1)
+  ,1px 9px 28px rgba(0,0,255,1);
+  background: linear-gradient(80deg,rgba(0,0,200),rgba(0,60,255));
+  
+}
+
+.button-right:hover{
+  box-shadow:
+  1px 8px 10px rgba(255,255,255,1)
+  ,1px 10px 30px rgba(0,100,255,1)
+  ,1px 12px 50px rgba(0,0,255,1);
+}
+
+.button-right:active{
+  box-shadow:
+  1px 2px  10px rgba(255,255,255,1)
+  ,
+  1px 4px 30px rgba(255,255,255,1)
+  ,
+  1px 7px 50px rgba(0,100,255,1)
+  ,1px 7px 60px rgba(0,0,255,1);
+  
+}
+
+.all{
+  width:50vh;
+  height:50vw;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.button-all{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
